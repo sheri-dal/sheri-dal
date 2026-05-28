@@ -1,4 +1,4 @@
-# Hi, I'm Sheheryar Hussain 👋
+# Hi, I'm Sheheryar Hussain
 
 ## Full-Stack Software Engineer | .NET Core | Angular | Flutter | SQL Server
 
