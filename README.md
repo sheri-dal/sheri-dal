@@ -1,10 +1,10 @@
 # Hi, I'm Sheheryar Hussain 👋
 
-## Full-Stack Software Engineer | .NET Core | Flutter | SQL Server
+## Full-Stack Software Engineer | .NET Core | Angular | Flutter | SQL Server
 
 📍 Nürnberg, Germany
 
-I build scalable web, mobile, and backend applications using .NET Core, C#, Flutter, SQL Server, and clean architecture principles. My experience includes enterprise software, ERP integrations, logistics systems, POS solutions, offline-first mobile apps, and REST API development.
+I build scalable web, mobile, and backend applications using .NET Core, C#, Angular, Flutter, SQL Server, and clean architecture principles. My experience includes enterprise ERP systems, logistics platforms, POS solutions, offline-first mobile apps, multi-tenant business workflows, and REST API development.
 
 ---
 
@@ -18,10 +18,16 @@ I build scalable web, mobile, and backend applications using .NET Core, C#, Flut
 - Entity Framework Core
 - Clean Architecture
 
-### Mobile Development
+### Frontend & Mobile
+- Angular
+- TypeScript
+- RxJS
 - Flutter
 - Dart
 - GetX
+- Nebular UI/Auth
+- Bootstrap
+- Syncfusion Components
 - Offline-First Applications
 - Cross-Platform Development
 
@@ -48,6 +54,13 @@ I build scalable web, mobile, and backend applications using .NET Core, C#, Flut
 ### Logistic Hub
 Freelance logistics management platform with shipment workflows, secure APIs, role-based authentication, deployment automation, and operational management features.
 
+**Tech:** .NET Core, SQL Server, JWT, REST APIs, CI/CD
+
+### SA Web Client (ERP/POS)
+Enterprise Angular ERP/POS frontend with multi-tenant and branch-aware architecture supporting sales, purchases, inventory, accounts, POS, payroll, CRM, manufacturing, reporting, PDF/Excel workflows, and reusable modular UI systems.
+
+**Tech:** Angular 12, TypeScript, RxJS, Nebular, Bootstrap, Syncfusion
+
 ### SA-POS
 Offline Point-of-Sale system integrated with ERP and inventory workflows handling production business operations.
 
@@ -64,6 +77,7 @@ Enterprise ERP workflows for sales, inventory, accounting, manufacturing, and bu
 - Full-Stack Software Engineering
 - Enterprise Application Development
 - Logistics & ERP Systems
+- Multi-Tenant Architecture
 - Backend API Architecture
 - SQL Server & Data Handling
 - Offline-First Mobile Apps
@@ -74,7 +88,7 @@ Enterprise ERP workflows for sales, inventory, accounting, manufacturing, and bu
 ## Contact
 
 📧 shaharyarhussain0@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/sheheryar-hussain-dev/
+🔗 LinkedIn: https://www.linkedin.com/in/sheheryar-hussain/
 
 ---
 
