@@ -1,10 +1,11 @@
 # Hi, I'm Sheheryar Hussain
 
-## Full-Stack Software Engineer | .NET Core | Angular | Flutter | SQL Server
+## Full-Stack Software Engineer | .NET Core • Angular • Flutter • SQL Server
+Building ERP, logistics, POS, and offline-first business systems with clean architecture and scalable APIs.
 
 📍 Nürnberg, Germany
 
-I build scalable web, mobile, and backend applications using .NET Core, C#, Angular, Flutter, SQL Server, and clean architecture principles. My experience includes enterprise ERP systems, logistics platforms, POS solutions, offline-first mobile apps, multi-tenant business workflows, and REST API development.
+I specialize in building production-ready business applications: backend APIs, admin dashboards, mobile ordering apps, POS systems, ERP modules, authentication flows, reporting, deployment, and database-driven workflows.
 
 ---
 
@@ -51,24 +52,83 @@ I build scalable web, mobile, and backend applications using .NET Core, C#, Angu
 
 ## Featured Projects
 
-### Logistic Hub
-Freelance logistics management platform with shipment workflows, secure APIs, role-based authentication, deployment automation, and operational management features.
+### Logistic Hub — Freelance Logistics Management Platform
 
-**Tech:** .NET Core, SQL Server, JWT, REST APIs, CI/CD
+A full-stack logistics platform built to manage shipment operations, customer records, user roles, and backend workflows for a logistics business.
 
-### SA Web Client (ERP/POS)
-Enterprise Angular ERP/POS frontend with multi-tenant and branch-aware architecture supporting sales, purchases, inventory, accounts, POS, payroll, CRM, manufacturing, reporting, PDF/Excel workflows, and reusable modular UI systems.
+**My Role:** Full-stack developer  
+**Tech Stack:** .NET Core, C#, SQL Server, Entity Framework Core, JWT, REST APIs, Angular, GitHub Actions, VPS Deployment
 
-**Tech:** Angular 12, TypeScript, RxJS, Nebular, Bootstrap, Syncfusion
+**Key Contributions:**
+- Designed secure REST APIs for logistics workflows
+- Implemented JWT-based authentication and role-based access
+- Built database structure for shipment and operational data
+- Added deployment workflow for VPS hosting
+- Worked on production-ready backend structure using clean architecture principles
 
-### SA-POS
-Offline Point-of-Sale system integrated with ERP and inventory workflows handling production business operations.
+---
 
-### Order Booker App
-Flutter-based mobile ordering solution with offline storage, synchronization, and sales workflow automation.
+### SA Web Client — ERP/POS Frontend System
 
-### Splendid Accounts ERP
-Enterprise ERP workflows for sales, inventory, accounting, manufacturing, and business reporting.
+Enterprise-level Angular frontend for ERP and POS operations including sales, purchases, inventory, accounts, payroll, CRM, manufacturing, reporting, and business workflows.
+
+**My Role:** Frontend / Full-stack contributor  
+**Tech Stack:** Angular 12, TypeScript, RxJS, Nebular UI/Auth, Bootstrap, Syncfusion, REST APIs
+
+**Key Contributions:**
+- Built reusable Angular modules and UI components
+- Integrated ERP APIs with frontend workflows
+- Worked on multi-tenant and branch-aware business logic
+- Implemented PDF/Excel reporting flows
+- Improved maintainability through modular frontend structure
+
+---
+
+### SA-POS — Offline Point-of-Sale System
+
+POS system designed for business operations with offline support, ERP integration, inventory handling, and sales workflows.
+
+**My Role:** Flutter / Desktop application developer  
+**Tech Stack:** Flutter, Dart, SQLite, REST APIs, GetX, Thermal Printer Integration, ERP Integration
+
+**Key Contributions:**
+- Developed offline-first POS functionality
+- Integrated local SQLite storage for offline sales
+- Added synchronization workflow with ERP backend
+- Worked on receipt printing and POS business flows
+- Improved app reliability for production usage
+
+---
+
+### Order Booker App — Mobile Sales Ordering App
+
+Flutter mobile application for sales teams to create orders, manage customer visits, and sync data with backend systems.
+
+**My Role:** Mobile app developer  
+**Tech Stack:** Flutter, Dart, GetX, SQLite, REST APIs, Local Storage, Background Location/Sync
+
+**Key Contributions:**
+- Built mobile order booking workflows
+- Added offline storage for field sales usage
+- Implemented data synchronization with backend APIs
+- Managed user profile/session data locally
+- Improved mobile UX for sales operations
+
+---
+
+### Splendid Accounts ERP — Business ERP System
+
+ERP system covering sales, inventory, accounting, manufacturing, reporting, and operational business modules.
+
+**My Role:** Full-stack / ERP developer  
+**Tech Stack:** .NET Core, C#, SQL Server, Entity Framework Core, Angular, REST APIs, Crystal/PDF/Excel Reporting
+
+**Key Contributions:**
+- Worked on ERP modules for business operations
+- Developed backend APIs and database workflows
+- Supported reporting and data export features
+- Improved accounting and inventory-related workflows
+- Helped maintain scalable business logic across modules
 
 ---
 
