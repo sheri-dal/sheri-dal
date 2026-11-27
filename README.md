@@ -1,11 +1,14 @@
 # Hi, I'm Sheheryar Hussain
 
 ## Full-Stack Software Engineer | .NET Core • Angular • Flutter • SQL Server
+### (Full-Stack-Softwareentwickler | .NET Core • Angular • Flutter • SQL Server)
 Building ERP, logistics, POS, and offline-first business systems with clean architecture and scalable APIs.
 
-📍 Nürnberg, Germany
+📍 Nürnberg, Germany (Bayern / Mittelfranken) — open to remote and on-site roles across the DACH region
 
 I specialize in building production-ready business applications: backend APIs, admin dashboards, mobile ordering apps, POS systems, ERP modules, authentication flows, reporting, deployment, and database-driven workflows.
+
+🌐 Portfolio: https://sheri-dal.github.io/My-Portfolio/
 
 ---
 
@@ -148,8 +151,9 @@ ERP system covering sales, inventory, accounting, manufacturing, reporting, and 
 ## Contact
 
 📧 shaharyarhussain0@gmail.com  
-🔗 LinkedIn: https://www.linkedin.com/in/sheheryar-hussain/
+🔗 LinkedIn: https://www.linkedin.com/in/sheheryar-hussain/  
+🌐 Portfolio: https://sheri-dal.github.io/My-Portfolio/
 
 ---
 
-> Open to remote, freelance, contract, and full-stack software engineering opportunities.
+> Open to remote, freelance, contract, and full-stack software engineering opportunities — Full-Stack Developer / Full-Stack-Softwareentwickler, Backend Developer, .NET Core Developer, Angular Developer, Flutter Developer.
